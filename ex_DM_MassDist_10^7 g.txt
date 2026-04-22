@@ -1,0 +1,86 @@
+Calcul de la solution monochromatique...
+Oh2_mono = 4.554015e-04
+
+Calcul pour la distribution Log-Normal (typ=0)...
+Mi = 10^7.0 g, a*i = 0.0, mDM = 10^-3.0 GeV
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.000190390467114211, Oh2_mono = 0.0004554015461415773, Ratio = Oh2/Oh2_mono = 0.4180716309097061, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -58.192836909029396 %
+
+Calcul pour la distribution Power Law (typ=1)...
+Mi = 10^7.0 g, a*i = 0.0, mDM = 10^-3.0 GeV
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.00024019119123909515, Oh2_mono = 0.0004554015461415773, Ratio = Oh2/Oh2_mono = 0.5274272634208919, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -47.25727365791081 %
+
+Calcul pour la distribution Critical Collapse (typ=2)...
+Mi = 10^7.0 g, a*i = 0.0, mDM = 10^-3.0 GeV
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.00046067944916741883, Oh2_mono = 0.0004554015461415773, Ratio = Oh2/Oh2_mono = 1.0115895588641692, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = 1.1589558864169325 %
+
+Calcul pour la distribution Metric Preheating (typ=3)...
+Mi = 10^7.0 g, a*i = 0.0, mDM = 10^-3.0 GeV
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003902570706170315, Oh2_mono = 0.0004554015461415773, Ratio = Oh2/Oh2_mono = 0.8569515714725013, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -14.304842852749863 %
+
+Calcul pour la distribution Multimodal (typ=4)...
+Mi = 10^7.0 g, a*i = 0.0, mDM = 10^-3.0 GeV
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.00020480961860016078, Oh2_mono = 0.0004554015461415773, Ratio = Oh2/Oh2_mono = 0.4497341309783095, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -55.02658690216904 %
+
+
+Calcul de la solution monochromatique...
+Oh2_mono = 5.134133e-04
+
+Calcul pour la distribution Log-Normal (typ=0)...
+Mi = 10^7.0 g, a*i = 0.8, mDM = 10^-3.0 GeV
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.00033813942875480645, Oh2_mono = 0.0005134133287654269, Ratio = Oh2/Oh2_mono = 0.658610538156283, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -34.1389461843717 %
+
+Calcul pour la distribution Power Law (typ=1)...
+Mi = 10^7.0 g, a*i = 0.8, mDM = 10^-3.0 GeV
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003232735705695504, Oh2_mono = 0.0005134133287654269, Ratio = Oh2/Oh2_mono = 0.6296555863613947, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -37.03444136386053 %
+
+Calcul pour la distribution Critical Collapse (typ=2)...
+Mi = 10^7.0 g, a*i = 0.8, mDM = 10^-3.0 GeV
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0005500869796952251, Oh2_mono = 0.0005134133287654269, Ratio = Oh2/Oh2_mono = 1.071431045660589, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = 7.143104566058903 %
+
+Calcul pour la distribution Metric Preheating (typ=3)...
+Mi = 10^7.0 g, a*i = 0.8, mDM = 10^-3.0 GeV
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0005910206974193812, Oh2_mono = 0.0005134133287654269, Ratio = Oh2/Oh2_mono = 1.1511596296897315, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = 15.11596296897315 %
+
+Calcul pour la distribution Multimodal (typ=4)...
+Mi = 10^7.0 g, a*i = 0.8, mDM = 10^-3.0 GeV
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003579650249350759, Oh2_mono = 0.0005134133287654269, Ratio = Oh2/Oh2_mono = 0.6972258117954439, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -30.27741882045561 %
+
+
+Calcul de la solution monochromatique...
+Oh2_mono = 5.633765e-04
+
+Calcul pour la distribution Log-Normal (typ=0)...
+Mi = 10^7.0 g, a*i = 0.99, mDM = 10^-3.0 GeV
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003746446797290042, Oh2_mono = 0.0005633764716826278, Ratio = Oh2/Oh2_mono = 0.6649988037485106, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -33.50011962514894 %
+
+Calcul pour la distribution Power Law (typ=1)...
+Mi = 10^7.0 g, a*i = 0.99, mDM = 10^-3.0 GeV
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003256539810335958, Oh2_mono = 0.0005633764716826278, Ratio = Oh2/Oh2_mono = 0.5780397254804945, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -42.19602745195055 %
+
+Calcul pour la distribution Critical Collapse (typ=2)...
+Mi = 10^7.0 g, a*i = 0.99, mDM = 10^-3.0 GeV
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0006105863315363483, Oh2_mono = 0.0005633764716826278, Ratio = Oh2/Oh2_mono = 1.0837980679468553, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = 8.379806794685528 %
+
+Calcul pour la distribution Metric Preheating (typ=3)...
+Mi = 10^7.0 g, a*i = 0.99, mDM = 10^-3.0 GeV
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0006118656900921689, Oh2_mono = 0.0005633764716826278, Ratio = Oh2/Oh2_mono = 1.0860689447408391, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = 8.606894474083923 %
+
+Calcul pour la distribution Multimodal (typ=4)...
+Mi = 10^7.0 g, a*i = 0.99, mDM = 10^-3.0 GeV
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDM=0.5: 10**Mi = 10000000.0, Oh2 = 0.0003958928253671993, Oh2_mono = 0.0005633764716826278, Ratio = Oh2/Oh2_mono = 0.7027145173187519, Diff = 100.*(Oh2-Oh2_mono)/Oh2_mono % = -29.728548268124815 %
+

@@ -1,0 +1,95 @@
+=== Results for different sDR values ===
+
+
+--- sDR = 0.0 (scl) ---
+(Monochromatic), sDR=0.0: 10**Mi = 100000000.0, DNeff_mono = 0.09672901644182308
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.0
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDR=0.0: 10**Mi = 100000000.0, DNeff = 0.10712078449820997, DNeff_mono = 0.09672901644182308, Ratio = DNeff/DNeff_mono = 1.1074317556266784, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.743175562667835 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.0
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDR=0.0: 10**Mi = 100000000.0, DNeff = 0.10661538062678509, DNeff_mono = 0.09672901644182308, Ratio = DNeff/DNeff_mono = 1.102206809793296, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.2206809793296 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.0
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDR=0.0: 10**Mi = 100000000.0, DNeff = 0.10329632133386489, DNeff_mono = 0.09672901644182308, Ratio = DNeff/DNeff_mono = 1.0678938454418345, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 6.789384544183458 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.0
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDR=0.0: 10**Mi = 100000000.0, DNeff = 0.10651483902773291, DNeff_mono = 0.09672901644182308, Ratio = DNeff/DNeff_mono = 1.1011673947061733, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.11673947061732 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.0
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDR=0.0: 10**Mi = 100000000.0, DNeff = 0.10677172500145397, DNeff_mono = 0.09672901644182308, Ratio = DNeff/DNeff_mono = 1.1038231228751407, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.382312287514063 %
+
+--- sDR = 0.5 (fer) ---
+(Monochromatic), sDR=0.5: 10**Mi = 100000000.0, DNeff_mono = 0.10480680234406566
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.5
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDR=0.5: 10**Mi = 100000000.0, DNeff = 0.11598771836275942, DNeff_mono = 0.10480680234406566, Ratio = DNeff/DNeff_mono = 1.106681205500273, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.668120550027306 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.5
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDR=0.5: 10**Mi = 100000000.0, DNeff = 0.115426748565737, DNeff_mono = 0.10480680234406566, Ratio = DNeff/DNeff_mono = 1.1013287876755136, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.13287876755135 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.5
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDR=0.5: 10**Mi = 100000000.0, DNeff = 0.1119266190993005, DNeff_mono = 0.10480680234406566, Ratio = DNeff/DNeff_mono = 1.067932773407794, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 6.793277340779383 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.5
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDR=0.5: 10**Mi = 100000000.0, DNeff = 0.11531910507917592, DNeff_mono = 0.10480680234406566, Ratio = DNeff/DNeff_mono = 1.1003017218348088, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.030172183480886 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 0.5
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDR=0.5: 10**Mi = 100000000.0, DNeff = 0.11560013740042294, DNeff_mono = 0.10480680234406566, Ratio = DNeff/DNeff_mono = 1.1029831539075519, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.298315390755185 %
+
+--- sDR = 1.0 (vec) ---
+(Monochromatic), sDR=1.0: 10**Mi = 100000000.0, DNeff_mono = 0.04238529077070423
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 1.0
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDR=1.0: 10**Mi = 100000000.0, DNeff = 0.04716102715495439, DNeff_mono = 0.04238529077070423, Ratio = DNeff/DNeff_mono = 1.1126743806025992, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 11.267438060259916 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 1.0
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDR=1.0: 10**Mi = 100000000.0, DNeff = 0.046972559635857676, DNeff_mono = 0.04238529077070423, Ratio = DNeff/DNeff_mono = 1.1082278493727844, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.822784937278444 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 1.0
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDR=1.0: 10**Mi = 100000000.0, DNeff = 0.045246683123996816, DNeff_mono = 0.04238529077070423, Ratio = DNeff/DNeff_mono = 1.067509088678243, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 6.7509088678243 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 1.0
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDR=1.0: 10**Mi = 100000000.0, DNeff = 0.04692167709989604, DNeff_mono = 0.04238529077070423, Ratio = DNeff/DNeff_mono = 1.107027373098199, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.702737309819893 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 1.0
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDR=1.0: 10**Mi = 100000000.0, DNeff = 0.04703113450490995, DNeff_mono = 0.04238529077070423, Ratio = DNeff/DNeff_mono = 1.109609811557948, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 10.960981155794794 %
+
+--- sDR = 2.0 (gra) ---
+(Monochromatic), sDR=2.0: 10**Mi = 100000000.0, DNeff_mono = 0.004870737760085144
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 2.0
+Mass Distribution type = Log-Normal, pars = 1.0 
+Type 0 (Log-Normal), sDR=2.0: 10**Mi = 100000000.0, DNeff = 0.005437723017101752, DNeff_mono = 0.004870737760085144, Ratio = DNeff/DNeff_mono = 1.116406442913629, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 11.64064429136288 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 2.0
+Mass Distribution type = Power Law, pars = [1.0, 2.5] 
+Type 1 (Power Law), sDR=2.0: 10**Mi = 100000000.0, DNeff = 0.00541842051413373, DNeff_mono = 0.004870737760085144, Ratio = DNeff/DNeff_mono = 1.112443490293555, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 11.244349029355496 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 2.0
+Mass Distribution type = Critical Collapse, pars = None 
+Type 2 (Critical Collapse), sDR=2.0: 10**Mi = 100000000.0, DNeff = 0.005197179624784264, DNeff_mono = 0.004870737760085144, Ratio = DNeff/DNeff_mono = 1.0670210306484276, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 6.702103064842755 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 2.0
+Mass Distribution type = Metric Preheating, pars = None 
+Type 3 (Metric Preheating), sDR=2.0: 10**Mi = 100000000.0, DNeff = 0.005411546274352228, DNeff_mono = 0.004870737760085144, Ratio = DNeff/DNeff_mono = 1.111032155887947, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 11.103215588794711 %
+
+Mi = 10^8.0 g, a*i = 0.0, sDR = 2.0
+Mass Distribution type = Multimodal, pars = [1.0, 2.5] 
+Type 4 (Multimodal), sDR=2.0: 10**Mi = 100000000.0, DNeff = 0.005424448052885771, DNeff_mono = 0.004870737760085144, Ratio = DNeff/DNeff_mono = 1.11368099045245, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 11.368099045245005 %
+

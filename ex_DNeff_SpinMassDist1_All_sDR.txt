@@ -1,0 +1,115 @@
+=== Results for different types of mass and spin distributions ===
+
+
+--- sDR = 0.0 (scl) ---
+(Monochromatic), sDR=0.0: 10**Mi = 10000000.0, DNeff_mono = 0.048727515297732525
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.0 
+Mass Distribution type = Log-Normal, pars = 1.0
+Spin Distribution type = Gaussian, pars = 0.1
+Type 0 (Log-Normal + Gaussian), sDR=0.0: 10**Mi = 10000000.0, DNeff = 0.10548717378565992, DNeff_mono = 0.048727515297732525, Ratio = DNeff/DNeff_mono = 2.1648379389163854, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 116.48379389163853 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.0 
+Mass Distribution type = Power Law, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 1 (Power Law + Gaussian), sDR=0.0: 10**Mi = 10000000.0, DNeff = 0.09076548677910345, DNeff_mono = 0.048727515297732525, Ratio = DNeff/DNeff_mono = 1.8627152692788158, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 86.27152692788157 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.0 
+Mass Distribution type = Critical Collapse, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 2 (Critical Collapse + Gaussian), sDR=0.0: 10**Mi = 10000000.0, DNeff = 0.08554011217812973, DNeff_mono = 0.048727515297732525, Ratio = DNeff/DNeff_mono = 1.755478637797693, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 75.54786377976929 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.0 
+Mass Distribution type = Metric preheating, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 3 (Metric Preheating + Gaussian), sDR=0.0: 10**Mi = 10000000.0, DNeff = 0.10060086194964771, DNeff_mono = 0.048727515297732525, Ratio = DNeff/DNeff_mono = 2.0645596504348958, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 106.4559650434896 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.0 
+Mass Distribution type = Multimodal, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 4 (Multimodal + Gaussian), sDR=0.0: 10**Mi = 10000000.0, DNeff = 0.0957985693608996, DNeff_mono = 0.048727515297732525, Ratio = DNeff/DNeff_mono = 1.9660056289666277, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 96.60056289666277 %
+
+--- sDR = 0.5 (fer) ---
+(Monochromatic), sDR=0.5: 10**Mi = 10000000.0, DNeff_mono = 0.05821183722314298
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.5 
+Mass Distribution type = Log-Normal, pars = 1.0
+Spin Distribution type = Gaussian, pars = 0.1
+Type 0 (Log-Normal + Gaussian), sDR=0.5: 10**Mi = 10000000.0, DNeff = 0.11511365325796762, DNeff_mono = 0.05821183722314298, Ratio = DNeff/DNeff_mono = 1.9774956220107494, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 97.74956220107494 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.5 
+Mass Distribution type = Power Law, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 1 (Power Law + Gaussian), sDR=0.5: 10**Mi = 10000000.0, DNeff = 0.09637747609374958, DNeff_mono = 0.05821183722314298, Ratio = DNeff/DNeff_mono = 1.6556336424206397, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 65.56336424206397 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.5 
+Mass Distribution type = Critical Collapse, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 2 (Critical Collapse + Gaussian), sDR=0.5: 10**Mi = 10000000.0, DNeff = 0.10222493214701955, DNeff_mono = 0.05821183722314298, Ratio = DNeff/DNeff_mono = 1.7560849652479018, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 75.60849652479017 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.5 
+Mass Distribution type = Metric preheating, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 3 (Metric Preheating + Gaussian), sDR=0.5: 10**Mi = 10000000.0, DNeff = 0.12083555716756195, DNeff_mono = 0.05821183722314298, Ratio = DNeff/DNeff_mono = 2.07579013018201, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 107.57901301820101 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 0.5 
+Mass Distribution type = Multimodal, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 4 (Multimodal + Gaussian), sDR=0.5: 10**Mi = 10000000.0, DNeff = 0.11557618452058847, DNeff_mono = 0.05821183722314298, Ratio = DNeff/DNeff_mono = 1.985441278507517, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 98.5441278507517 %
+
+--- sDR = 1.0 (vec) ---
+(Monochromatic), sDR=1.0: 10**Mi = 10000000.0, DNeff_mono = 0.030766027725740365
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 1.0 
+Mass Distribution type = Log-Normal, pars = 1.0
+Spin Distribution type = Gaussian, pars = 0.1
+Type 0 (Log-Normal + Gaussian), sDR=1.0: 10**Mi = 10000000.0, DNeff = 0.047967252152023236, DNeff_mono = 0.030766027725740365, Ratio = DNeff/DNeff_mono = 1.5590979953480144, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 55.909799534801444 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 1.0 
+Mass Distribution type = Power Law, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 1 (Power Law + Gaussian), sDR=1.0: 10**Mi = 10000000.0, DNeff = 0.04317590753548345, DNeff_mono = 0.030766027725740365, Ratio = DNeff/DNeff_mono = 1.403363083475361, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 40.336308347536104 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 1.0 
+Mass Distribution type = Critical Collapse, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 2 (Critical Collapse + Gaussian), sDR=1.0: 10**Mi = 10000000.0, DNeff = 0.05065689093517405, DNeff_mono = 0.030766027725740365, Ratio = DNeff/DNeff_mono = 1.646520356373209, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 64.65203563732089 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 1.0 
+Mass Distribution type = Metric preheating, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 3 (Metric Preheating + Gaussian), sDR=1.0: 10**Mi = 10000000.0, DNeff = 0.06247253885736797, DNeff_mono = 0.030766027725740365, Ratio = DNeff/DNeff_mono = 2.0305688928798693, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 103.0568892879869 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 1.0 
+Mass Distribution type = Multimodal, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 4 (Multimodal + Gaussian), sDR=1.0: 10**Mi = 10000000.0, DNeff = 0.04911547037829843, DNeff_mono = 0.030766027725740365, Ratio = DNeff/DNeff_mono = 1.5964189727751568, Diff = 100.*(DNEff-DNEff_m)/  DNEff_m % = 59.64189727751568 %
+
+--- sDR = 2.0 (gra) ---
+(Monochromatic), sDR=2.0: 10**Mi = 10000000.0, DNeff_mono = 0.03609783853484971
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 2.0 
+Mass Distribution type = Log-Normal, pars = 1.0
+Spin Distribution type = Gaussian, pars = 0.1
+Type 0 (Log-Normal + Gaussian), sDR=2.0: 10**Mi = 10000000.0, DNeff = 0.03510337701406148, DNeff_mono = 0.03609783853484971, Ratio = DNeff/DNeff_mono = 0.972450939968936, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = -2.7549060031064108 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 2.0 
+Mass Distribution type = Power Law, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 1 (Power Law + Gaussian), sDR=2.0: 10**Mi = 10000000.0, DNeff = 0.033834232286105895, DNeff_mono = 0.03609783853484971, Ratio = DNeff/DNeff_mono = 0.9372924712221071, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = -6.2707528777892865 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 2.0 
+Mass Distribution type = Critical Collapse, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 2 (Critical Collapse + Gaussian), sDR=2.0: 10**Mi = 10000000.0, DNeff = 0.03030183329881724, DNeff_mono = 0.03609783853484971, Ratio = DNeff/DNeff_mono = 0.8394362246804092, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = -16.056377531959075 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 2.0 
+Mass Distribution type = Metric preheating, pars = None
+Spin Distribution type = Gaussian, pars = 0.1
+Type 3 (Metric Preheating + Gaussian), sDR=2.0: 10**Mi = 10000000.0, DNeff = 0.03960895025730543, DNeff_mono = 0.03609783853484971, Ratio = DNeff/DNeff_mono = 1.0972665363070424, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 9.72665363070425 %
+
+Mi = 10^7.0 g, a*i = 0.99, sDR = 2.0 
+Mass Distribution type = Multimodal, pars = [1.0, 2.5]
+Spin Distribution type = Gaussian, pars = 0.1
+Type 4 (Multimodal + Gaussian), sDR=2.0: 10**Mi = 10000000.0, DNeff = 0.03736251039356332, DNeff_mono = 0.03609783853484971, Ratio = DNeff/DNeff_mono = 1.0350345591327488, Diff = 100.*(DNEff-DNEff_m)/DNEff_m % = 3.503455913274876 %
+
